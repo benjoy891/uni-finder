@@ -8,7 +8,7 @@ from config.paginator import CustomPagination
 from universities.models import Program
 from users.filters import ProgramFilter
 from .serializers import ProgramDetailSerializer, StudentProgramListSerializer, UserResgistrationSerializer
-from rest_framework.permissions import IsAuthenticated
+from rest_framework.permissions import IsAuthenticated, AllowAny
 from django.db.models import F
 import logging
 from django.db.models import Q
