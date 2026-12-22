@@ -79,7 +79,7 @@ class UserLoginView(APIView):
         
 
 class StudentUniversityListView(APIView):
-    permission_classes = [IsAuthenticated]
+    permission_classes = [AllowAny]
     pagination_class = CustomPagination
 
     def get(self, request):
@@ -108,7 +108,7 @@ class StudentUniversityListView(APIView):
 
 
 class StudentProgramDetailView(APIView):
-    permission_classes = [IsAuthenticated]
+    permission_classes = [AllowAny]
 
     def get(self, request, pk):
         try: 
